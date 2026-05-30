@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XeDialer — Smart T9 Dialer for Android</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0d1b2a 0%, #1b2838 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        .card {
+            max-width: 480px;
+            width: 100%;
+            text-align: center;
+        }
+        .logo {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: -1px;
+        }
+        .logo .xe { color: #1e2d3d; }
+        .logo .dialer { color: #2e9e9e; }
+        .tagline {
+            color: #8899aa;
+            font-size: 16px;
+            margin-bottom: 32px;
+        }
+        .features {
+            text-align: left;
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-bottom: 28px;
+        }
+        .features h3 {
+            color: #2e9e9e;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+        .features li {
+            list-style: none;
+            padding: 6px 0;
+            font-size: 15px;
+            color: #bcccd6;
+        }
+        .features li::before {
+            content: "▸ ";
+            color: #2e9e9e;
+        }
+        .status {
+            font-size: 14px;
+            color: #667788;
+            margin-bottom: 24px;
+        }
+        .status .dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #2e9e9e;
+            border-radius: 50%;
+            margin-right: 6px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        .footer {
+            font-size: 13px;
+            color: #556677;
+        }
+        a, a:visited {
+            color: #2e9e9e;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="logo">
+            <span class="xe">Xe</span><span class="dialer">Dialer</span>
+        </div>
+        <p class="tagline">Smart T9 dialer & contact manager for Android</p>
+
+        <div class="features">
+            <h3>Features</h3>
+            <ul>
+                <li>T9 smart search — find contacts by name or number instantly</li>
+                <li>Swipe to call or message</li>
+                <li>Color-coded call log</li>
+                <li>Multiple theme support (AMOLED, Cyan, Orange, Light Classic &amp; more)</li>
+                <li>Dark &amp; light modes</li>
+                <li>Multilingual T9 keypad (EN, RU, and 10+ languages)</li>
+                <li>Contact editor with full CRUD</li>
+                <li>Minimal, clean design inspired by classic dialers</li>
+            </ul>
+        </div>
+
+        <p class="status"><span class="dot"></span> Coming soon to Google Play</p>
+
+        <p class="footer">
+            &copy; 2026 XeDialer &nbsp;|&nbsp;
+            <a href="mailto:hello@xedialer.app">hello@xedialer.app</a>
+        </p>
+    </div>
+</body>
+</html>
