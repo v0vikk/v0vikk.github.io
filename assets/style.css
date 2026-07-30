@@ -215,7 +215,7 @@ section { padding: 72px 0; }
 }
 .phone-frame {
     width: 220px;
-    aspect-ratio: 9 / 19.5;
+    aspect-ratio: 1080 / 2028;
     border-radius: 26px;
     border: 6px solid #223142;
     background: #000;
