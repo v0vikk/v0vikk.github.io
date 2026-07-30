@@ -202,6 +202,8 @@ section { padding: 72px 0; }
     padding: 8px 24px 32px;
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
+    max-width: 1300px;
+    margin: 0 auto;
 }
 .gallery::-webkit-scrollbar { height: 6px; }
 .gallery::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 4px; }
@@ -215,7 +217,7 @@ section { padding: 72px 0; }
 }
 .phone-frame {
     width: 220px;
-    aspect-ratio: 1080 / 2028;
+    aspect-ratio: 1080 / 2004;
     border-radius: 26px;
     border: 6px solid #223142;
     background: #000;
