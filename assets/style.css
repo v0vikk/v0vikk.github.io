@@ -202,9 +202,12 @@ section { padding: 72px 0; }
     padding: 8px 24px 32px;
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
-    max-width: 1300px;
-    margin: 0 auto;
 }
+/* Auto margins center the row while it fits on screen, and collapse to 0
+   as soon as it overflows — so the first frame stays reachable when the
+   gallery becomes scrollable. */
+.gallery-item:first-child { margin-left: auto; }
+.gallery-item:last-child { margin-right: auto; }
 .gallery::-webkit-scrollbar { height: 6px; }
 .gallery::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 4px; }
 .gallery-item {
